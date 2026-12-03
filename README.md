@@ -121,3 +121,9 @@ Unit tests cover depth walking, fees, stale/crossed books, limited liquidity, qu
 **GitHub portfolio:** https://github.com/rajachanna
 
 **License:** MIT. Trading and market-data use involve significant risks. This project is not investment advice, not an execution product and not a claim about realizable profit.
+
+---
+
+### Contact & Collaboration
+
+**Telegram:** [@Mukhtiarali_99](https://t.me/Mukhtiarali_99)
